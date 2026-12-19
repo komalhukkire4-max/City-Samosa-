@@ -1,0 +1,272 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City Samosa | सिटी समोसा</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">🥟 City Samosa</div>
+    <nav id="navbar">
+        <a href="#home">Home</a>
+        <a href="#menu">Our Menu</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="tagline">FRESH • TASTY • DELICIOUS</p>
+        <h1>Welcome to <span>City Samosa!</span></h1>
+        <h2>चविष्ट पदार्थांचे आपले आवडते ठिकाण!</h2>
+        <p>
+            Enjoy the delicious taste of Indian street food.
+            Fresh snacks, amazing flavours and happiness in every bite!
+        </p>
+        <a href="#menu" class="btn">Explore Our Menu →</a>
+    </div>
+    <div class="hero-image">
+        <div class="food-circle">🥟</div>
+        <span class="floating-food">🍟</span>
+        <span class="floating-drink">🥤</span>
+    </div>
+</section>
+
+
+<section class="menu-section" id="menu">
+    <div class="heading">
+        <p>OUR SPECIALITIES</p>
+        <h2>Our Delicious Menu</h2>
+        <h3>आमचा स्वादिष्ट मेनू</h3>
+    </div>
+
+    <div class="filters">
+        <button class="active" data-filter="all">All</button>
+        <button data-filter="snacks">Snacks</button>
+        <button data-filter="chaat">Chaat</button>
+        <button data-filter="meals">Meals</button>
+        <button data-filter="drinks">Drinks</button>
+    </div>
+
+    <div class="food-grid">
+
+        <div class="food-card" data-category="snacks">
+            <div class="food-icon">
+                <img src="https://c.ndtvimg.com/2023-01/arpuiqr8_vada-pav_625x300_04_January_23.jpg?im=FaceCrop%2Calgorithm%3Ddnn%2Cwidth%3D384%2Cheight%3D384" alt="Vada Pav">
+            </div>
+            <h3>Vada Pav</h3>
+            <p>वडापाव</p>
+            <strong>₹20</strong>
+        </div>
+
+        <div class="food-card" data-category="snacks">
+            <div class="food-icon">
+                <img src="https://momspantry.ca/cdn/shop/products/2803_samosa_stock_380x_crop_center%402x.jpg?v=1503603192" alt="Samosa">
+            </div>
+            <h3>Samosa</h3>
+            <p>समोसा</p>
+            <strong>₹20</strong>
+        </div>
+
+        <div class="food-card" data-category="snacks">
+            <div class="food-icon">
+                <img src="https://images.herzindagi.info/her-zindagi-hindi/images/2024/12/17/template/image/kachori-1734438756818.jpg" alt="Kachori">
+            </div>
+            <h3>Kachori</h3>
+            <p>कचोरी</p>
+            <strong>₹25</strong>
+        </div>
+
+        <div class="food-card" data-category="snacks">
+            <div class="food-icon">
+                <img src="https://static.wixstatic.com/media/485dec_d444b342cbca4316b0f13c41a2fd6600~mv2.jpg/v1/fill/w_980%2Ch_982%2Cal_c%2Cq_85/485dec_d444b342cbca4316b0f13c41a2fd6600~mv2.jpg" alt="Dahi Vada">
+            </div>
+            <h3>Dahi Vada</h3>
+            <p>दही वडा</p>
+            <strong>₹40</strong>
+        </div>
+
+        <div class="food-card" data-category="snacks">
+            <div class="food-icon">
+                <img src="https://www.vegandietfood.com/wp-content/uploads/2021/10/Bread-Pakora-Recipe.jpg" alt="Bread Pakoda">
+            </div>
+            <h3>Bread Pakoda</h3>
+            <p>ब्रेड पकोडा</p>
+            <strong>₹25</strong>
+        </div>
+
+        <div class="food-card" data-category="snacks">
+            <div class="food-icon">
+                <img src="https://panjisweets.com/cdn/shop/products/vada-pav_e24372ba-12b9-4e92-8f80-37c0528cc31e_grande.jpg?v=1523700830" alt="Crispy Vada Pav">
+            </div>
+            <h3>Crispy Vada Pav</h3>
+            <p>क्रिस्पी वडापाव</p>
+            <strong>₹25</strong>
+        </div>
+
+        <div class="food-card" data-category="snacks">
+            <div class="food-icon">
+                <img src="https://b.zmtcdn.com/data/dish_photos/2b9/0bd35a9a546a9afb24627b4e6c50e2b9.jpeg" alt="Crispy Patties">
+            </div>
+            <h3>Crispy Patties</h3>
+            <p>क्रिस्पी पॅटीस</p>
+            <strong>₹25</strong>
+        </div>
+
+        <div class="food-card" data-category="chaat">
+            <div class="food-icon">
+                <img src="https://imagedelivery.net/sUObPaPLm0LSJKmto2AQQw/7d0e3358-07cd-4561-34bc-a4074fceb000/public" alt="Pani Puri">
+            </div>
+            <h3>Pani Puri</h3>
+            <p>पाणीपुरी</p>
+            <strong>₹30</strong>
+        </div>
+
+        <div class="food-card" data-category="chaat">
+            <div class="food-icon">
+                <img src="https://i.pinimg.com/originals/4b/c2/c7/4bc2c7bfe0966697af79a64f440bee3d.jpg" alt="Bhel Puri">
+            </div>
+            <h3>Bhel Puri</h3>
+            <p>भेळपुरी</p>
+            <strong>₹40</strong>
+        </div>
+
+        <div class="food-card" data-category="chaat">
+            <div class="food-icon">
+                <img src="https://arorasweets.co.in/images/jalebi.webp" alt="Jalebi">
+            </div>
+            <h3>Jalebi</h3>
+            <p>जलेबी</p>
+            <strong>Ask at Shop</strong>
+        </div>
+
+        <div class="food-card" data-category="snacks">
+            <div class="food-icon">
+                <img src="https://90degrees.in/cdn/shop/files/DSC05122.jpg?v=1725617661&width=1946" alt="Puff Patties">
+            </div>
+            <h3>Puff Patties</h3>
+            <p>पफ पॅटीस</p>
+            <strong>₹25</strong>
+        </div>
+
+        <div class="food-card" data-category="snacks">
+            <div class="food-icon">
+                <img src="https://sharkninja.sg/cdn/shop/articles/20260427092242-aloo-20puff-20patties.png?v=1777433818" alt="Aloo Patties">
+            </div>
+            <h3>Aloo Patties</h3>
+            <p>आलू पॅटीस</p>
+            <strong>₹25</strong>
+        </div>
+
+        <div class="food-card" data-category="meals">
+    <div class="food-icon">
+        <img src="images/chole-bhature.jpg" alt="Chole Bhature">
+    </div>
+    <h3>Chole Bhature</h3>
+    <p>छोले भटुरे</p>
+    <strong>₹140</strong>
+</div>
+
+        <div class="food-card" data-category="drinks">
+            <div class="food-icon">
+                <img src="https://media-assets.swiggy.com/swiggy/image/upload/f_auto,q_auto,fl_lossy/RX_THUMBNAIL/IMAGES/VENDOR/2025/5/18/2acd1257-58e8-4b49-b925-2896043b93ce_1098094.jpg" alt="Lassi">
+            </div>
+            <h3>Lassi</h3>
+            <p>लस्सी</p>
+            <strong>₹25</strong>
+        </div>
+
+        <div class="food-card" data-category="drinks">
+            <div class="food-icon">
+                <img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_400/a11596604bfa52922b6e84ae04f66ec4" alt="Mango Shake">
+            </div>
+            <h3>Mango Shake</h3>
+            <p>मँगो शेक</p>
+            <strong>₹25</strong>
+        </div>
+
+    </div>
+</section>
+
+
+<section class="gallery">
+    <div class="heading">
+        <p>FOOD GALLERY</p>
+        <h2>A Taste of India</h2>
+        <h3>भारतीय खाद्यपदार्थांची खास मेजवानी</h3>
+    </div>
+
+    <div class="gallery-grid">
+        <img src="https://cdn.getyourguide.com/img/tour/0df5de3961fefb3a527878395d7a98da53f92c543c67ac51bb521fc8772452de.jpg/145.jpg" alt="Indian samosas">
+        <img src="https://b.zmtcdn.com/data/pictures/4/19412034/38acc00002ea986a2bd74c578297e318.jpg?crop=960%3A500%3B%2A%2C%2A&fit=around%7C960%3A500" alt="Indian chaat">
+        <img src="https://b.zmtcdn.com/data/pictures/chains/9/22658139/1775849468a7f1b368-74d0-486a-8329-3b8f0ea2ac2d.png" alt="Indian food platter">
+        <img src="https://www.chalopakistan.co/cdn/shop/files/16-Picsart-AiImageEnhancer.jpg?v=1764311170&width=3840" alt="Indian street food stall">
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>About City Samosa</h2>
+    <h3>आमच्याबद्दल</h3>
+    <p>
+        City Samosa is your favourite destination for delicious
+        Indian snacks and refreshing drinks.
+    </p>
+    <p>
+        सिटी समोसा येथे तुम्हाला चविष्ट नाश्ता आणि स्वादिष्ट पेये मिळतील.
+        आपल्या आवडत्या पदार्थांचा आनंद घ्या!
+    </p>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Visit Our Shop</h2>
+    <h3>आम्हाला भेट द्या!</h3>
+    <p>🕘 Opening Hours: 9 AM – 10 PM</p>
+    <p>📍 Shop Address: To be updated</p>
+    <p>📞 Contact details: karunesh kushvaha = 9935547771</p>
+</section>
+<section class="contact" id="contact">
+    <div class="heading">
+        <p>GET IN TOUCH</p>
+        <h2>Contact & Party Booking</h2>
+        <h3>संपर्क साधा आणि कार्यक्रमासाठी ऑर्डर द्या</h3>
+    </div>
+
+    <div class="contact-box">
+        <h3>🎂 Celebrate with City Samosa!</h3>
+        <p>
+            Make your special occasions more delicious with our tasty food.
+            We accept special orders for:
+        </p>
+
+        <ul>
+            <li>🎂 Birthday Parties – वाढदिवस समारंभ</li>
+            <li>🎉 Family Functions – कौटुंबिक कार्यक्रम</li>
+            <li>🏫 School & College Events – शाळा व कॉलेज कार्यक्रम</li>
+            <li>🎊 Special Events – विशेष समारंभ</li>
+        </ul>
+
+        <h3>Contact Details | संपर्क माहिती</h3>
+        <p><strong>Opening Hours:</strong> 9:00 AM – 10:00 PM</p>
+        <p><strong>Phone:</strong> To be updated</p>
+        <p><strong>Address:</strong> To be updated</p>
+
+        <p class="contact-note">
+            Contact us for birthday party and bulk orders!
+            वाढदिवस आणि मोठ्या ऑर्डरसाठी आमच्याशी संपर्क साधा!
+        </p>
+    </div>
+</section>
+<footer>
+    <h2>🥟 City Samosa</h2>
+    <p>चव अशी, की पुन्हा याल!</p>
+    <p>© 2026 City Samosa. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
